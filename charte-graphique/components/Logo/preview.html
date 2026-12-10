@@ -1,0 +1,20 @@
+<!-- @dsCard group="Marque" height=250 subtitle="Symbole seul et signatures horizontales" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400..600&family=Geist+Mono:wght@500&display=swap">
+<style>
+body{margin:0;font-family:var(--font-body);background:var(--bg)}
+.row{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;padding:16px}
+.tile{border-radius:var(--radius-lg);padding:32px 24px;display:grid;place-items:center;min-height:180px;border:1px solid var(--line);background:var(--surface)}
+.tile.nuit{background:var(--nuit);border-color:var(--nuit)}
+.lock{display:flex;align-items:center;gap:14px}
+.lock img{width:42px;height:42px}
+.lock span{font-family:var(--font-display);font-weight:800;font-size:28px;letter-spacing:-.02em;color:var(--ink)}
+.nuit .lock span{color:var(--on-nuit)}
+.cap{font-family:var(--font-mono);font-size:11px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);margin-top:14px;text-align:center}
+.nuit .cap{color:var(--on-nuit-muted)}
+.syms{display:flex;gap:14px}.syms img{width:48px;height:48px}
+</style>
+<div class="row">
+  <div class="tile"><div><div class="lock"><img src="../../../assets/logos/relais-ti-symbole-couleur.svg" alt="Symbole Relais TI"><span>Relais TI</span></div><div class="cap">Signature · fond clair</div></div></div>
+  <div class="tile nuit"><div><div class="lock"><img src="../../../assets/logos/relais-ti-symbole-couleur.svg" alt="Symbole Relais TI"><span>Relais TI</span></div><div class="cap">Signature · nuit</div></div></div>
+  <div class="tile"><div><div class="syms"><img src="../../../assets/logos/relais-ti-symbole-couleur.svg" alt="Couleur"><img src="../../../assets/logos/relais-ti-symbole-nuit.svg" alt="Nuit"><img src="../../../assets/logos/relais-ti-symbole-une-couleur.svg" alt="Une couleur"></div><div class="cap">Couleur · nuit · une couleur</div></div></div>
+</div>

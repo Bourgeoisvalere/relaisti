@@ -1,0 +1,20 @@
+<!-- @dsCard group="Retour d'état" height=150 subtitle="Pastilles de bilan TI" -->
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&family=Geist:wght@400..600&family=Geist+Mono:wght@500&display=swap">
+<style>
+body{margin:0;font-family:var(--font-body);background:var(--bg)}
+.wrap{display:grid;grid-template-columns:1fr 1fr;gap:16px;padding:16px}
+.card{border-radius:var(--radius-lg);background:var(--surface);border:1px solid var(--line);padding:6px 0}
+.card.nuit{background:var(--nuit);border-color:var(--nuit)}
+.li{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:12px 18px;font-size:15px;color:var(--ink)}
+.li+.li{border-top:1px dashed var(--line)}
+.nuit .li{color:var(--on-nuit)} .nuit .li+.li{border-color:rgba(159,176,202,.3)}
+.pill{font-family:var(--font-mono);font-weight:500;font-size:12px;padding:4px 10px;border-radius:var(--radius-pill);white-space:nowrap}
+.ok{background:var(--ok-soft);color:var(--ok)}
+.warn{background:var(--warn-soft);color:var(--warn)}
+.nuit .ok{background:rgba(142,240,200,.14);color:var(--signal)}
+.nuit .warn{background:rgba(240,166,81,.16);color:#f0a651}
+</style>
+<div class="wrap">
+  <div class="card"><div class="li">SPF · DKIM · DMARC<span class="pill ok">conforme</span></div><div class="li">Sauvegardes 3-2-1<span class="pill warn">jamais testé</span></div></div>
+  <div class="card nuit"><div class="li">Responsable Loi 25<span class="pill ok">en place</span></div><div class="li">Authentification multifacteur<span class="pill warn">à déployer</span></div></div>
+</div>

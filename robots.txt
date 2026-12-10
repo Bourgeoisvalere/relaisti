@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+Disallow: /index.v1.backup.html
+
+Sitemap: https://relaisti.ca/sitemap.xml

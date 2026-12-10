@@ -1,0 +1,77 @@
+/* Relais TI — généré depuis tokens.json */
+:root, [data-theme="light"] {
+  --relais-blue: #2e59f0;
+  --relais-blue-300: #8ea9ff;
+  --nuit: #081a33;
+  --signal: #8ef0c8;
+  --bg: #f2f5f9;
+  --surface: #ffffff;
+  --ink: #0a1628;
+  --muted: #4d5c72;
+  --line: #d6dee9;
+  --accent: #2e59f0;
+  --accent-soft: #e4eafe;
+  --on-nuit: #e8eef8;
+  --on-nuit-muted: #9fb0ca;
+  --ok: #0b7f5e;
+  --ok-soft: #ddf3ec;
+  --warn: #a85e0a;
+  --warn-soft: #fbebd9;
+  --danger: #c23a3a;
+  --shadow-lift: 0 40px 80px -40px rgba(4, 11, 22, 0.55);
+  --shadow-hover: 0 10px 24px -10px rgba(46, 89, 240, 0.8);
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-6: 24px;
+  --space-8: 32px;
+  --space-12: 48px;
+  --space-16: 64px;
+  --space-24: 96px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 18px;
+  --radius-xl: 28px;
+  --radius-pill: 999px;
+  --font-display: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
+  --font-body: Geist, "Segoe UI", system-ui, sans-serif;
+  --font-mono: "Geist Mono", ui-monospace, Consolas, monospace;
+}
+@media (prefers-color-scheme: dark) { :root:not([data-theme="light"]) {
+  --bg: #070f1c;
+  --surface: #0d1a2d;
+  --ink: #e6ecf5;
+  --muted: #9aa9be;
+  --line: #1e2f48;
+  --accent: #8ea9ff;
+  --accent-soft: #16244a;
+  --ok: #41c99d;
+  --ok-soft: #0e2c25;
+  --warn: #f0a651;
+  --warn-soft: #33220e;
+  --danger: #ff7a7a;
+  color-scheme: dark; } }
+[data-theme="dark"] {
+  --bg: #070f1c;
+  --surface: #0d1a2d;
+  --ink: #e6ecf5;
+  --muted: #9aa9be;
+  --line: #1e2f48;
+  --accent: #8ea9ff;
+  --accent-soft: #16244a;
+  --ok: #41c99d;
+  --ok-soft: #0e2c25;
+  --warn: #f0a651;
+  --warn-soft: #33220e;
+  --danger: #ff7a7a;
+  color-scheme: dark;
+}
+.display-xl { font-family: var(--font-display); font-size: 64px; line-height: 64px; font-weight: 800; letter-spacing: -0.035em; }
+.display-l { font-family: var(--font-display); font-size: 44px; line-height: 46px; font-weight: 800; letter-spacing: -0.02em; }
+.title { font-family: var(--font-display); font-size: 22px; line-height: 26px; font-weight: 700; letter-spacing: -0.01em; }
+.lead { font-family: var(--font-body); font-size: 19px; line-height: 30px; font-weight: 400; }
+.body { font-family: var(--font-body); font-size: 17px; line-height: 27px; font-weight: 400; }
+.small { font-family: var(--font-body); font-size: 14px; line-height: 22px; font-weight: 400; }
+.kicker { font-family: var(--font-mono); font-size: 12px; line-height: 16px; font-weight: 500; letter-spacing: 0.1em; }
+.data { font-family: var(--font-mono); font-size: 13px; line-height: 18px; font-weight: 500; }
